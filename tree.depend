@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1763576140 source:d:\berkasnatanael\berkas telkom\matakuliahsmstr3\strukturdata\tp10\tree\main.cpp
+	"tree.h"
+
+1763574622 d:\berkasnatanael\berkas telkom\matakuliahsmstr3\strukturdata\tp10\tree\tree.h
+	<iostream>
+
+1763576169 source:d:\berkasnatanael\berkas telkom\matakuliahsmstr3\strukturdata\tp10\tree\tree.cpp
+	"tree.h"
+
