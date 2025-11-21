@@ -1,5 +1,7 @@
 #include "tree.h"
 
+// INI DI BRANCH NIGGER
+
 int main()
 {
     adrNode root;
